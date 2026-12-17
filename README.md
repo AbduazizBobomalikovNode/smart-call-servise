@@ -4,6 +4,8 @@
 
 # Smart Call Service
 
+📖 **Batafsil maqola (o'zbekcha):** [Smart Call: jadvalni brauzerda yozasiz, qo‘ng‘iroqni ESP32 chaladi](https://blog.abdusoft.uz/smart-call-iot-qongiroq-tizimi)
+
 **Maktab va o'quv markazlari uchun aqlli qo'ng'iroq tizimi: qo'ng'iroq jadvalini veb-paneldan boshqarasiz, qurilma (ESP) uni MQTT orqali oladi va vaqtida chaladi.**
 
 ![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?logo=nodedotjs&logoColor=white)
